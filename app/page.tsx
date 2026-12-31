@@ -9,7 +9,7 @@ export default function Home() {
       <section className="intro">
         <div>
           <h1 className="intro-title">
-            모델 위에서 시스템을 만들다가,
+            AI로 시스템을 만들다가,
             <br />
             요즘은 모델이 왜 작동하는지 연구합니다.
           </h1>
