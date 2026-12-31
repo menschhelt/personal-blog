@@ -10,11 +10,11 @@ export const metadata: Metadata = {
     template: "%s — Sihoon Kim",
   },
   description:
-    "시스템, 모델의 원리, 그리고 우리가 무엇에 속고 있는지에 대한 기록.",
+    "김시훈의 블로그. 서울대학교 전기·정보공학부, MILAB.",
   openGraph: {
     title: "Sihoon Kim",
     description:
-      "시스템, 모델의 원리, 그리고 우리가 무엇에 속고 있는지에 대한 기록.",
+      "김시훈의 블로그. 서울대학교 전기·정보공학부, MILAB.",
     type: "website",
   },
 };

@@ -26,13 +26,12 @@ export type TocItem = {
 export const posts: PostMeta[] = [
   {
     slug: "2026-retrospective",
-    title: "착시를 걷어낸 1년: 2026 회고",
-    subtitle:
-      "뉴욕과 샌프란시스코에서 서울로, 시스템을 짓던 엔지니어에서 원리를 반증하는 연구자로.",
+    title: "2026년 회고",
+    subtitle: "뉴욕, 샌프란시스코, 그리고 서울로 돌아와 연구실에 들어가기까지.",
     excerpt:
-      "네 번의 피봇과 퇴사, 샌프란시스코에서의 다섯 가지 가설, 거절 우선의 엔진 대숙청, 그리고 가을 연구실 합류까지. 2026년은 내가 세운 구조 바깥의 '나 아닌 심판'과 처음 정면으로 부딪힌 해였다.",
+      "1월을 뉴욕에서 시작해 샌프란시스코와 도쿄를 거쳐 서울로 돌아왔다. 퀀트 엔진을 만들다 퇴사했고, 창업해 제품을 내보았고, 가을부터는 연구실에 들어갔다. 올해 겪은 변화와 아직 풀리지 않은 고민을 정리했다.",
     date: "2026.12.31",
-    category: "Retrospective",
+    category: "Note",
     file: "2026-retrospective.md",
     breaks: false,
     featured: true,
@@ -44,7 +43,7 @@ export const posts: PostMeta[] = [
     title: "사람은 무엇에 움직이는가",
     subtitle: "그리고 그 움직임은 지금 어떤 형식으로 담기고 있는가.",
     excerpt:
-      "인간 에너지가 구조와 형식을 만나 마찰을 일으킬 때 감정이 뜬다. 제품과 시장을 감정의 표면이 아니라 에너지의 흐름으로 다시 읽은 노트.",
+      "사람 안의 에너지가 구조와 형식을 만나 어디서 흐르고 어디서 막히는지에 대해 적은 글.",
     date: "2026.06.03",
     category: "Essay",
     file: "what-moves-people.md",
@@ -56,7 +55,7 @@ export const posts: PostMeta[] = [
     subtitle:
       "AI를 묻다가 결국 인간을 물었다 — 이해, 개념, 그리고 나 아닌 심판에 대하여.",
     excerpt:
-      "회사를 떠나며 남긴 첫 번째 체크포인트. 사람은 어떻게 흐릿한 상태에서 개념을 만들고, 왜 혼자 쌓은 세련된 성을 깨 줄 외부가 필요한가.",
+      "회사를 나온 직후 남긴 메모. 사람은 어떻게 흐릿한 상태에서 개념을 만들고, 왜 혼자 하는 생각에는 외부의 마찰이 필요한가.",
     date: "2026.05.31",
     category: "Essay",
     file: "understanding.md",

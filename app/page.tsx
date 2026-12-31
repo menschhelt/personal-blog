@@ -9,30 +9,29 @@ export default function Home() {
       <section className="intro">
         <div>
           <h1 className="intro-title">
-            시스템과 모델이 왜 작동하는지,
+            모델 위에서 시스템을 만들다가,
             <br />
-            그리고 우리가 무엇에 속고 있는지를 씁니다.
+            요즘은 모델이 왜 작동하는지 연구합니다.
           </h1>
           <p className="intro-sub">
-            서울대학교 전기·정보공학부에서 공부하며 MILAB에서 LLM 사후학습을
-            연구하고 있습니다. 뉴욕과 샌프란시스코에서 퀀트 엔진과 제품을
-            만들다가, 지금은 더 바닥에 있는 질문을 파고 있습니다.
+            서울대학교 전기·정보공학부 학부생이며, MILAB에서 LLM 사후학습을
+            공부하고 있습니다. 일하고 공부하며 정리한 메모와 회고를 올립니다.
           </p>
         </div>
         <div className="intro-meta">
           <span className="status-line">
             <span className="status-dot" aria-hidden="true" />
-            Seoul, KR
+            Seoul
           </span>
           <span>SNU ECE · MILAB</span>
-          <span>LLM Post-Training &amp; Systems</span>
+          <span>LLM Post-Training</span>
         </div>
       </section>
 
       {featured && (
         <section className="featured" aria-label="최신 글">
           <div className="section-label">
-            <span>Featured</span>
+            <span>Latest</span>
             <span>{featured.date}</span>
           </div>
           <Link href={`/posts/${featured.slug}`} className="featured-link">
@@ -50,12 +49,12 @@ export default function Home() {
                 <span>·</span>
                 <span>{featured.category}</span>
                 <span>·</span>
-                <span>{getReadingTime(featured.slug)} min read</span>
+                <span>{getReadingTime(featured.slug)} min</span>
               </div>
               <h2 className="featured-title">{featured.title}</h2>
               <p className="featured-excerpt">{featured.excerpt}</p>
               <span className="featured-cta">
-                Read essay <span className="arrow" aria-hidden="true">→</span>
+                읽기 <span className="arrow" aria-hidden="true">→</span>
               </span>
             </div>
           </Link>
@@ -64,8 +63,8 @@ export default function Home() {
 
       <section className="index-section" aria-label="전체 글 목록">
         <div className="section-label">
-          <span>Archive</span>
-          <span>{String(posts.length).padStart(2, "0")} essays</span>
+          <span>Writing</span>
+          <span>{String(posts.length).padStart(2, "0")}</span>
         </div>
         <ul className="post-list">
           {posts.map((p) => (
