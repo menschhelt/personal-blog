@@ -24,8 +24,8 @@ two-sided marketplace가 막히면서 봄에 팀이 방향을 급선회했다. �
     <figcaption>Brooklyn Bridge, January</figcaption>
   </figure>
   <figure>
-    <img src="/images/2026/nyc-oculus.jpg" alt="뉴욕 오큘러스 내부" loading="lazy" />
-    <figcaption>Oculus, New York, May</figcaption>
+    <img src="/images/2026/nyc-williamsburg.jpg" alt="윌리엄스버그 브리지" loading="lazy" />
+    <figcaption>Williamsburg Bridge, May</figcaption>
   </figure>
 </div>
 
@@ -34,6 +34,17 @@ two-sided marketplace가 막히면서 봄에 팀이 방향을 급선회했다. �
 AI와 함께 코드를 짜는 환경도 마찬가지였다. 코드는 여러 파일이 서로 의존하고 얽혀 있는 그래프 구조다. 기능이 한데 뒤섞인 3,000줄짜리 파일은 retrieval 단위가 지나치게 커져서, 에이전트가 일부만 찾으려 해도 관련 없는 코드가 context window에 통째로 딸려 들어오고 모델이 정작 중요한 부분에 집중하지 못한다. 반대로 파일마다 역할을 깔끔하게 분리해 두면 경로만 보고도 필요한 코드만 딱 골라 불러올 수 있다. 모듈화를 철저히 하는 건 취향 문제가 아니라, 에이전트 context 오염을 막는 가장 현실적인 방법이었다.
 
 결국 회사를 나왔다. 일주일에 백 시간 가까이 일하며 몸은 갈려 나가는데도 떠나기가 망설여져서, 남아야 할 이유를 종이에 적어 봤다. 막상 적고 보니 대부분은 함께 고생한 팀원들에 대한 애정과 이미 손에 익은 코드베이스, 뉴욕에서 쌓아 둔 관계들, 그리고 맨땅에서 다시 시작해야 하는 불안감을 피하고 싶어 그냥 버티려는 관성이었다. 바닥부터 방향을 바꿀 권한이 없는 입장에서 이 제품이 맞는 방향인지 의심하며 버티는 건 팀에도 나한테도 좋지 않았다. 뉴욕을 떠나기 전날에는 코딩을 쉬고 혼자 월스트리트부터 센트럴파크, MoMA까지 하루 종일 걸었다. 힘들었지만 정말 많이 배웠던 시간이다.
+
+<div class="photo-pair">
+  <figure>
+    <img src="/images/2026/nyc-eastriver-night.jpg" alt="새벽 3시 이스트리버에서 본 맨해튼" loading="lazy" />
+    <figcaption>East River, 3 a.m., May 17</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/2026/nyc-moma-glass.jpg" alt="뉴욕 MoMA 전시 작품" loading="lazy" />
+    <figcaption>MoMA, May 26</figcaption>
+  </figure>
+</div>
 
 ---
 
@@ -53,12 +64,12 @@ Ryan의 답장이 거기를 정확히 찔렀다. 감정은 판단을 망치는 �
 
 <div class="photo-pair">
   <figure>
-    <img src="/images/2026/sf-fog-goldengate.jpg" alt="안개 낀 금문교와 샌프란시스코" loading="lazy" />
-    <figcaption>Golden Gate, February</figcaption>
+    <img src="/images/2026/sf-cityhall-moon.jpg" alt="보름달이 뜬 샌프란시스코 시청" loading="lazy" />
+    <figcaption>San Francisco, May 28</figcaption>
   </figure>
   <figure>
-    <img src="/images/2026/sf-cityhall-moon.jpg" alt="보름달이 뜬 샌프란시스코 시청" loading="lazy" />
-    <figcaption>San Francisco, May</figcaption>
+    <img src="/images/2026/stanford-hoover.jpg" alt="스탠퍼드 캠퍼스" loading="lazy" />
+    <figcaption>Stanford, May 31</figcaption>
   </figure>
 </div>
 
@@ -78,11 +89,22 @@ Ryan의 답장이 거기를 정확히 찔렀다. 감정은 판단을 망치는 �
 
 다른 하나는 확률제어 수업에서 들었던 "인생도 누적 보상의 기댓값을 최대화하는 게임"이라는 말에 대한 의문이었다. 위험을 따지지 않고 기댓값(E[∑R])만 최대화하라는 관점은, 한 번 0이 되면 게임이 영영 끝나는 파산(absorbing state)과 사람마다 다른 안전망의 차이를 완전히 무시해 버린다.
 
-100만 원으로 시작해서 동전 앞면이면 가진 돈의 50%를 따고(1.5배), 뒷면이면 40%를 잃는(0.6배) 게임을 보면 바로 드러난다. 평행우주에 나를 1만 명 세워 놓고 한 번 던졌을 때의 평균(ensemble average)은 `0.5 × 1.5 + 0.5 × 0.6 = 1.05`로 매 판 +5%씩 불어난다. 단순 기댓값 최대화 기준으로는 무조건 해야 하는 게임이다. 하지만 현실의 나 혼자서 이 게임을 계속 이어 가면 앞면 한 번, 뒷면 한 번에 `100 → 150 → 90`이 된다. 한 판당 평균 배율은 `√(1.5 × 0.6) ≈ 0.949`, 매 판 약 5.1%씩 줄어 오래 던지면 거의 확실하게 빈털터리가 된다. 평행우주 평균이 +5%로 나오는 건 앞면만 연달아 뽑은 극소수의 운 좋은 몇 명이 전체 평균을 확 끌어올렸기 때문이다.
+100만 원으로 시작해서 동전 앞면이면 가진 돈의 50%를 따고(1.5배), 뒷면이면 40%를 잃는(0.6배) 게임을 보면 바로 드러난다. 평행우주에 나를 1만 명 세워 놓고 한 번 던졌을 때의 평균(ensemble average)은 0.5×1.5 + 0.5×0.6 = 1.05, 즉 매 판 5%씩 불어난다. 단순 기댓값 최대화 기준으로는 무조건 해야 하는 게임이다. 하지만 현실의 나 혼자서 이 게임을 계속 이어 가면 앞면 한 번, 뒷면 한 번에 100 → 150 → 90이 된다. 한 판당 평균 배율은 √(1.5 × 0.6) ≈ 0.949, 매 판 약 5.1%씩 줄어 오래 던지면 거의 확실하게 빈털터리가 된다. 평행우주 평균이 +5%로 나오는 건 앞면만 연달아 뽑은 극소수의 운 좋은 몇 명이 전체 평균을 확 끌어올렸기 때문이다.
 
 인생에는 파산이나 크게 다치는 일처럼 한 번 발을 헛디디면 다음 판이 없는 한계선이 있다. 평균 수심이 1.2m인 강이라도 한가운데가 3m면 못 건넌다. 그래서 한 번뿐인 인생에서는 단순 기댓값을 쫓기보다, 파산선만은 절대 넘지 않으면서 장기적으로 복리 성장률을 키우는 편이 훨씬 합리적이다.
 
 이렇게 정리하고 나니 왜 누구에게는 안정적인 직장이 맞고 누구에게는 창업이 맞는지 자연스럽게 이해됐다. 성격이 과감해서나 겁이 많아서가 아니다. 사람마다 얻고 싶은 가치가 다르고, 파산선까지의 거리가 다르다. 부양할 가족이 있고 당장 버틸 여유가 빠듯한 사람에게는 큰 도전이 곧장 생계 위기로 직결된다. 반면 고정비가 적고 엔지니어링 기술이 있고 망해도 다시 일어설 안전망이 있는 시기에는 창업이 무모한 도박이 아니라, 잃을 건 제한적이고 얻을 건 큰 유리한 승부가 된다. 그리고 한 번뿐인 게임에서는 판단이 합리적이었어도 동전 뒷면이 나올 수 있다. 중요한 건 뒷면이 나왔을 때 완전히 무너지지 않았는지, 틀렸다는 걸 인정하고 다음 판단을 얼마나 빨리 고쳤는지다. 트레이딩에서 한 번의 베팅 크기를 정하는 리스크 관리와 같은 셈법이다. 기대 수익이 아니라 살아남을 확률부터 정하고, 그 안에서 크기를 고른다.
+
+<div class="photo-pair">
+  <figure>
+    <img src="/images/2026/camping-tents.jpg" alt="캘리포니아 언덕의 텐트" loading="lazy" />
+    <figcaption>Backpacking, California, June</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/2026/camping-stars.jpg" alt="캠핑장의 밤하늘" loading="lazy" />
+    <figcaption>Same night, June</figcaption>
+  </figure>
+</div>
 
 ---
 
@@ -102,12 +124,12 @@ Ryan의 답장이 거기를 정확히 찔렀다. 감정은 판단을 망치는 �
 
 <div class="photo-pair">
   <figure>
-    <img src="/images/2026/nyc-moma-glass.jpg" alt="뉴욕 MoMA 전시 작품" loading="lazy" />
-    <figcaption>MoMA, New York</figcaption>
+    <img src="/images/2026/sf-startup-space.jpg" alt="샌프란시스코 스타트업 공간" loading="lazy" />
+    <figcaption>San Francisco, July 1</figcaption>
   </figure>
   <figure>
     <img src="/images/2026/sf-legion-rodin.jpg" alt="샌프란시스코 Legion of Honor" loading="lazy" />
-    <figcaption>Legion of Honor, San Francisco</figcaption>
+    <figcaption>Legion of Honor, July 2</figcaption>
   </figure>
 </div>
 
@@ -129,7 +151,16 @@ Python reference 구현과 Rust 실행 엔진을 소수점 여섯째 자리까�
 
 이때부터 시스템을 짤 때 실패를 숨기지 않는(fail-closed) 원칙을 분명히 세워 뒀다. 포지션이나 잔고 조회가 실패하면 절대 0원으로 처리하지 않고 원인이 담긴 에러를 그대로 띄우게 했다. 아직 마감되지 않은 오늘치 집계 데이터는 확정된 것처럼 넘기지 않고 보류하게 했고, 로그에는 기록된 것만 남기지 않고 무엇을 기록하지 못했는지도 같이 남기게 했다. 검증이 끝나지 않은 상태를 절대 "안전"으로 처리하지 않고, 공식 문서에 없는 API나 검증되지 않은 가정은 어물쩍 넘기지 않고 그 자리에서 바로 에러를 내게 했다.
 
-![서울 책상 위 두 대의 맥북](/images/2026/seoul-desk.jpg)
+<div class="photo-pair">
+  <figure>
+    <img src="/images/2026/seoul-desk.jpg" alt="서울 책상 위 두 대의 맥북" loading="lazy" />
+    <figcaption>Seoul, July</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/2026/seoul-cafe-incident.jpg" alt="장애를 고치던 카페 테이블" loading="lazy" />
+    <figcaption>Incident day, August 2</figcaption>
+  </figure>
+</div>
 
 여름에 겪은 실서비스 장애와 이 시기의 리팩토링을 거치며 실무 습관도 크게 바뀌었다. 알림이나 결제처럼 API 응답이 끝난 뒤 백그라운드에서 돌아가는 작업을 짤 때는 "가장 치명적인 타이밍에 서버가 죽으면 뭐가 유실되고, 어떻게 복구할 수 있지?"부터 묻는다. 느린 구간을 잡을 때는 겉으로 드러난 API 응답 시간만 보는 대신, 그 아래에서 네트워크 왕복이 몇 번 일어나는지와 DB 실행 계획·인덱스부터 열어 본다. 그리고 두 컴포넌트의 데이터가 어긋난다고 중간에 동기화 서버를 하나 더 붙이기 전에, 둘이 애초에 같은 원천 데이터를 공유할 수 없는지부터 따진다. 중간에 다리를 하나 더 놓으면 나중에는 그 다리가 또 고장 난다.
 
@@ -141,9 +172,9 @@ Python reference 구현과 Rust 실행 엔진을 소수점 여섯째 자리까�
 
 석 달을 지내 보니, 퀀트 엔진과 실서비스 장애를 겪으며 몸에 밴 "숫자를 액면 그대로 믿지 않는 습관"이 연구실에서도 그대로 통했다.
 
-11월에 분산 강화학습 프레임워크(`verl`)로 PPO와 GRPO를 직접 돌리며 제일 먼저 마주친 것도 지표의 착시였다. 학습 초반에 `vf_explained_var` 지표가 `-200,000`대까지 튀길래 모델이 망가진 줄 알았는데, 뜯어보니 분모인 타깃 분산이 0에 가까워지며 숫자가 튄 것뿐이었다. 설정 파일에는 loss를 `token-mean`으로 적어 두었다. 토큰마다 같은 가중치를 준다는 뜻이다. 그런데 소스 코드를 열어 보니 micro-batch 안에서 먼저 평균을 낸 뒤 gradient를 누적하는 구현이라, `micro_batch=1`에서는 시퀀스마다 같은 가중치가 걸렸다. 긴 풀이의 토큰일수록 덜 반영되는, 이름과 다른 loss였다. 800스텝쯤에서 모델이 같은 토큰을 반복하며 무너지는 것처럼 보일 때도 바로 끄지 않고 100스텝을 더 지켜봤더니, 900스텝에서 스스로 회복해 성능이 다시 올라왔다. 남이 만든 학습 파이프라인 위에서 대시보드 그래프 한 장만 보고 결론을 내렸다면 셋 중 어느 것도 제대로 읽지 못했을 것이다.
+11월에 분산 강화학습 프레임워크(verl)로 PPO와 GRPO를 직접 돌리며 제일 먼저 마주친 것도 지표의 착시였다. 학습 초반에 vf_explained_var 지표가 -200,000대까지 튀길래 모델이 망가진 줄 알았는데, 뜯어보니 분모인 타깃 분산이 0에 가까워지며 숫자가 튄 것뿐이었다. 설정 파일에는 loss를 token-mean으로 적어 두었다. 토큰마다 같은 가중치를 준다는 뜻이다. 그런데 소스 코드를 열어 보니 micro-batch 안에서 먼저 평균을 낸 뒤 gradient를 누적하는 구현이라, micro_batch=1에서는 시퀀스마다 같은 가중치가 걸렸다. 긴 풀이의 토큰일수록 덜 반영되는, 이름과 다른 loss였다. 800스텝쯤에서 모델이 같은 토큰을 반복하며 무너지는 것처럼 보일 때도 바로 끄지 않고 100스텝을 더 지켜봤더니, 900스텝에서 스스로 회복해 성능이 다시 올라왔다. 남이 만든 학습 파이프라인 위에서 대시보드 그래프 한 장만 보고 결론을 내렸다면 셋 중 어느 것도 제대로 읽지 못했을 것이다.
 
-지표를 의심하는 습관이 붙고 나니 질문이 꼬리를 물었다. 11월 말 사수에게 슬랙으로 보낸 첫 질문은 KL의 방향에 관한 것이었다. SFT는 `KL(p_data || π_θ)`, 그러니까 데이터 분포 쪽에서 기댓값을 취하는 Forward KL을 줄인다. 그런데 RL 단계에서 거는 KL penalty는 `KL(π_θ || π_ref)`로, 모델 자신의 분포에서 기댓값을 취하는 Reverse KL이다. 기준이 되는 분포도 데이터에서 SFT 모델로 바뀐다. 나는 이 뒤집힘이 계산 때문에 어쩔 수 없이 생긴 것인지, 수학적으로 노린 이점이 있는 것인지 궁금했다. 방향을 그대로 두면 왜 안 되는지도 알고 싶었다.
+지표를 의심하는 습관이 붙고 나니 질문이 꼬리를 물었다. 11월 말 사수에게 슬랙으로 보낸 첫 질문은 KL의 방향에 관한 것이었다. SFT는 KL(p_data ‖ π_θ), 그러니까 데이터 분포 쪽에서 기댓값을 취하는 Forward KL을 줄인다. 그런데 RL 단계에서 거는 KL penalty는 KL(π_θ ‖ π_ref)로, 모델 자신의 분포에서 기댓값을 취하는 Reverse KL이다. 기준이 되는 분포도 데이터에서 SFT 모델로 바뀐다. 나는 이 뒤집힘이 계산 때문에 어쩔 수 없이 생긴 것인지, 수학적으로 노린 이점이 있는 것인지 궁금했다. 방향을 그대로 두면 왜 안 되는지도 알고 싶었다.
 
 대화는 엉뚱한 데서 진전이 있었다. 나는 TRPO와 PPO의 제약을 RLHF의 KL penalty와 같은 종류로 여기고 있었다. 둘 다 과거의 정책을 기준 삼아 움직임을 묶어 두니 겉보기에는 닮았다. 사수와 주고받으며 따져 보니 기준점이 달랐다. PPO는 바로 직전 정책을 기준으로 삼고, 그 기준은 매 스텝 따라 움직인다. 한 번에 너무 멀리 가지 않게 하는 장치다. RLHF의 penalty는 SFT 모델이라는 한 점에 고정되어 있다. reward model이 불완전하니 모델이 그 빈틈을 파고들다 망가지지 않도록 붙잡아 두는 장치다. 사수는 한 가지를 덧붙였다. reward를 검증할 수 있어서 해킹당할 여지가 적으면 β는 보통 0에 가깝게 둔다고 했다. 그 극한에서 최적 정책은 SFT 분포를 정답인 경우로만 좁혀 다시 정규화한 분포가 된다.
 
@@ -173,7 +204,16 @@ Python reference 구현과 Rust 실행 엔진을 소수점 여섯째 자리까�
 
 그 뒤 열흘은 이 질문 하나를 붙들고 실험을 돌렸다. 모델 열한 개에서 엔트로피가 높은 자리마다 같은 지점에서 여러 번 풀게 하고, 나온 정답 풀이들이 실제로 서로 다른 전략인지 봤다. 결과는 통념의 반대였다. 엔트로피가 높을수록 풀이 전략은 덜 갈라졌다. 그 자리는 창의적인 갈림길이 아니라, 이미 길을 잃었거나 같은 말을 어떤 표현으로 쓸지 망설이는 자리였다.
 
-![서울대 301동에서 본 서울 야경](/images/2026/seoul-gwanak.jpg)
+<div class="photo-pair">
+  <figure>
+    <img src="/images/2026/seoul-gwanak.jpg" alt="서울대 301동에서 본 서울 야경" loading="lazy" />
+    <figcaption>Gwanak, October</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/2026/rooftop-night.jpg" alt="옥상에서 본 밤하늘" loading="lazy" />
+    <figcaption>Rooftop, October</figcaption>
+  </figure>
+</div>
 
 사수의 반응은 뜻밖이었다. 엔트로피라는 양 자체를 믿지 않는다고 했다. softmax는 원래 뾰족해서 상위 16개 토큰 바깥은 전부 노이즈로 보는 게 맞다는 것이었다. 그 말이 다음 실험의 기준이 됐다.
 
@@ -204,16 +244,27 @@ Python reference 구현과 Rust 실행 엔진을 소수점 여섯째 자리까�
 
 하지만 막상 현장에서 이중 정산과 왕복 송금 사고가 터졌을 때 그 사고를 막아 낸 건 코드가 아니었다. 실제 송금은 결국 사람 손으로 이뤄지다 보니, 코드는 사고가 난 뒤에 오류를 잡아낼 뿐 사고 자체를 막지 못했다. 운영진 회의에서 내가 수학적으로 계산해 간 예산안을 한 발 물리고, 대신 부원 누구나 기억하고 지킬 수 있는 규칙 네 가지(고정 공지 두 줄, 미리 협의하기, 공동통장 쓰기, 가용예산 90% 넘기지 않기)에 합의한 순간부터 더 이상 사고가 나지 않았다.
 
-재무 말고 요리 자체도 올해 내내 붙어 있던 일이었다. 1월 뉴욕 자취방에서 만둣국을 끓이며 해를 열었고, 6월 샌프란시스코 숙소에서도 냄비 하나로 볶음을 해 먹었다. 9월에는 집에서 파스타 네 접시를 냈고, 며칠 뒤에는 촛불을 켜고 상을 차렸다. 11월에는 동아리 공유주방에서 앞치마를 두르고 스테이크를 굽고 연어 한 마리를 통째로 받아 포를 떴다. 12월 27일에는 가족 넷을 위해 부라타 루꼴라 샐러드, 파스타, 부채살 스테이크, 메론 하몽, 티라미수까지 코스를 짜고 와인을 골랐다. 돌아보면 요리는 12월에 갑자기 생긴 취미가 아니라, 대륙이 바뀌어도 매번 리듬을 되찾을 때 먼저 손이 가던 일이었다.
-
 <div class="photo-pair">
   <figure>
     <img src="/images/2026/kitchen-steak.jpg" alt="공유주방에서 스테이크 굽기" loading="lazy" />
-    <figcaption>Shared kitchen, November</figcaption>
+    <figcaption>Shared kitchen, November 14</figcaption>
   </figure>
   <figure>
-    <img src="/images/2026/kitchen-salmon.jpg" alt="연어 포 뜨기" loading="lazy" />
-    <figcaption>Filleting salmon, November</figcaption>
+    <img src="/images/2026/snu-cafeteria.jpg" alt="서울대 학식 식판" loading="lazy" />
+    <figcaption>Cafeteria, SNU, November</figcaption>
+  </figure>
+</div>
+
+재무 말고 요리 자체도 올해 내내 붙어 있던 일이었다. 1월 뉴욕 자취방에서 만둣국을 끓이며 해를 열었고, 6월 샌프란시스코 숙소에서도 냄비 하나로 볶음을 해 먹었다. 9월에는 집에서 파스타 네 접시를 냈고, 며칠 뒤에는 촛불을 켜고 상을 차렸다. 11월에는 동아리 공유주방에서 앞치마를 두르고 스테이크를 구웠다. 12월 27일에는 가족 넷을 위해 부라타 루꼴라 샐러드, 파스타, 부채살 스테이크, 메론 하몽, 티라미수까지 코스를 짜고 와인을 골랐다. 돌아보면 요리는 12월에 갑자기 생긴 취미가 아니라, 대륙이 바뀌어도 매번 리듬을 되찾을 때 먼저 손이 가던 일이었다.
+
+<div class="photo-pair">
+  <figure>
+    <img src="/images/2026/seoul-pasta.jpg" alt="집에서 낸 파스타 네 접시" loading="lazy" />
+    <figcaption>Home, September 20</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/2026/seoul-candle-dinner.jpg" alt="촛불을 켠 저녁상" loading="lazy" />
+    <figcaption>Home, September 29</figcaption>
   </figure>
 </div>
 
