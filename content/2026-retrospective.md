@@ -97,12 +97,12 @@ Ryan의 답장이 거기를 정확히 찔렀다. 감정은 판단을 망치는 �
 
 <div class="photo-pair">
   <figure>
-    <img src="/images/2026/camping-tents.jpg" alt="캘리포니아 언덕의 텐트" loading="lazy" />
-    <figcaption>Backpacking, California, June</figcaption>
+    <img src="/images/2026/camping-trail.jpg" alt="배낭을 메고 오르는 언덕길" loading="lazy" />
+    <figcaption>Trail, California, June</figcaption>
   </figure>
   <figure>
-    <img src="/images/2026/camping-stars.jpg" alt="캠핑장의 밤하늘" loading="lazy" />
-    <figcaption>Same night, June</figcaption>
+    <img src="/images/2026/camping-tents.jpg" alt="캘리포니아 언덕의 텐트" loading="lazy" />
+    <figcaption>Camp, California, June</figcaption>
   </figure>
 </div>
 
@@ -151,16 +151,7 @@ Python reference 구현과 Rust 실행 엔진을 소수점 여섯째 자리까�
 
 이때부터 시스템을 짤 때 실패를 숨기지 않는(fail-closed) 원칙을 분명히 세워 뒀다. 포지션이나 잔고 조회가 실패하면 절대 0원으로 처리하지 않고 원인이 담긴 에러를 그대로 띄우게 했다. 아직 마감되지 않은 오늘치 집계 데이터는 확정된 것처럼 넘기지 않고 보류하게 했고, 로그에는 기록된 것만 남기지 않고 무엇을 기록하지 못했는지도 같이 남기게 했다. 검증이 끝나지 않은 상태를 절대 "안전"으로 처리하지 않고, 공식 문서에 없는 API나 검증되지 않은 가정은 어물쩍 넘기지 않고 그 자리에서 바로 에러를 내게 했다.
 
-<div class="photo-pair">
-  <figure>
-    <img src="/images/2026/seoul-desk.jpg" alt="서울 책상 위 두 대의 맥북" loading="lazy" />
-    <figcaption>Seoul, July</figcaption>
-  </figure>
-  <figure>
-    <img src="/images/2026/seoul-cafe-incident.jpg" alt="장애를 고치던 카페 테이블" loading="lazy" />
-    <figcaption>Incident day, August 2</figcaption>
-  </figure>
-</div>
+![서울 골목 위에 뜬 쌍무지개](/images/2026/seoul-double-rainbow.jpg)
 
 여름에 겪은 실서비스 장애와 이 시기의 리팩토링을 거치며 실무 습관도 크게 바뀌었다. 알림이나 결제처럼 API 응답이 끝난 뒤 백그라운드에서 돌아가는 작업을 짤 때는 "가장 치명적인 타이밍에 서버가 죽으면 뭐가 유실되고, 어떻게 복구할 수 있지?"부터 묻는다. 느린 구간을 잡을 때는 겉으로 드러난 API 응답 시간만 보는 대신, 그 아래에서 네트워크 왕복이 몇 번 일어나는지와 DB 실행 계획·인덱스부터 열어 본다. 그리고 두 컴포넌트의 데이터가 어긋난다고 중간에 동기화 서버를 하나 더 붙이기 전에, 둘이 애초에 같은 원천 데이터를 공유할 수 없는지부터 따진다. 중간에 다리를 하나 더 놓으면 나중에는 그 다리가 또 고장 난다.
 
@@ -229,16 +220,7 @@ Python reference 구현과 Rust 실행 엔진을 소수점 여섯째 자리까�
 
 9월에 복학했다. 개강 첫 주에 동아리 박람회를 돌았고, 요리 동아리에 들어갔다. 자료구조, 논리학, 초급 스페인어, 테크놀로지의 정치. 몇 년 만에 시간표대로 움직이는 생활로 돌아왔다.
 
-<div class="photo-pair">
-  <figure>
-    <img src="/images/2026/seoul-club-fair.jpg" alt="서울대 동아리 박람회 부스" loading="lazy" />
-    <figcaption>Club fair, SNU, September</figcaption>
-  </figure>
-  <figure>
-    <img src="/images/2026/seoul-gwanak-day.jpg" alt="관악에서 본 낮의 서울" loading="lazy" />
-    <figcaption>Gwanak, September</figcaption>
-  </figure>
-</div>
+![관악에서 본 낮의 서울](/images/2026/seoul-gwanak-day.jpg)
 
 동아리 재무를 맡았을 때 처음에는 엔지니어 버릇이 그대로 나왔다. 3만 줄 넘는 회계 검증 코드에 텔레그램 봇, 로컬 LLM 영수증 검수, 시트 자동 동기화까지 만들었고, 다음 기수 예산을 짤 때는 지난 기수 실집행 데이터를 회귀분석한 뒤 3만 번 시뮬레이션을 돌려 적자 확률 0%인 예산 상한을 뽑아 냈다.
 
@@ -246,7 +228,7 @@ Python reference 구현과 Rust 실행 엔진을 소수점 여섯째 자리까�
 
 <div class="photo-pair">
   <figure>
-    <img src="/images/2026/kitchen-steak.jpg" alt="공유주방에서 스테이크 굽기" loading="lazy" />
+    <img src="/images/2026/kitchen-dinner.jpg" alt="공유주방에서 차린 저녁" loading="lazy" />
     <figcaption>Shared kitchen, November 14</figcaption>
   </figure>
   <figure>
@@ -270,18 +252,7 @@ Python reference 구현과 Rust 실행 엔진을 소수점 여섯째 자리까�
 
 가까운 사람과의 갈등에서도 공학적으로 따지는 습관이 안 통하는 순간을 몇 번 겪었다. 코드나 데이터 앞에서는 내가 틀렸다는 근거만 나오면 20분 만에도 내 생각을 뒤집는다. 하지만 사람과 실시간으로 부딪히는 대화는 그렇게 흘러가지 않았다. 일상 속 위험과 안전 통계를 두고 다툰 적이 있는데, 통화 도중에 확률부터 들이대며 논리로 따지고 사과하면서도 뒤에 변명을 덧붙이니 상대는 자기 말을 듣지 않는다고 느꼈다. 나중에 차분히 되짚어 보며 서로 같은 단어를 다른 뜻으로 쓰고 있었다는 걸 깨닫고, 같은 통계라도 당사자가 느끼는 위험의 무게가 다르다는 걸 이해해 내 생각을 고치더라도, 그 자리에서 먼저 벽을 세웠던 순간은 그대로 남는다.
 
-12월에는 손으로 하는 일이 더 늘었다. Bambu 프린터로 네 가지 색으로 작은 헬로키티를 뽑으며 0.1밀리미터 단위로 오차를 잡았고, 온라인 수학 과외 프로필을 만들었고, 자료구조와 논리학 기말을 치렀다. 머릿속으로 생각만 굴리다 보면 마음이 붕 뜨기 쉬운데, 손과 몸을 쓰는 시간이 중심을 꽤 잘 잡아 줬다.
-
-<div class="photo-pair">
-  <figure>
-    <img src="/images/2026/bambu-printer.jpg" alt="Bambu 3D 프린터 화면의 헬로키티" loading="lazy" />
-    <figcaption>3D printer, December</figcaption>
-  </figure>
-  <figure>
-    <img src="/images/2026/family-table.jpg" alt="가족 저녁 식탁" loading="lazy" />
-    <figcaption>Home, December</figcaption>
-  </figure>
-</div>
+12월에는 온라인 수학 과외 프로필을 만들었고, 자료구조와 논리학 기말을 치렀다. 머릿속으로 생각만 굴리다 보면 마음이 붕 뜨기 쉬운데, 손과 몸을 쓰는 시간이 중심을 꽤 잘 잡아 줬다.
 
 ---
 
@@ -313,6 +284,6 @@ Python reference 구현과 Rust 실행 엔진을 소수점 여섯째 자리까�
 
 모든 걸 하나의 큰 이론으로 묶으려는 버릇도 여전하다. 5월에도 스스로 경계했는데 12월 연구에서도 초반에 하나로 다 설명하려는 거대한 이론에 또 매달렸다. 올해 실제로 힘이 있었던 건 거대한 이론이 아니라 범위는 좁지만 확실한 반증 하나였다. 게다가 초고를 다듬을 때 AI에게만 리뷰를 맡기면 이런 그럴듯한 unified framework에 오히려 살을 붙여 주며 칭찬하기 쉽다. 덜 다듬어진 상태에서라도 교수님이나 선배, 다른 연구자들에게 더 일찍 보여 주고 깨지는 연습이 필요하다.
 
-모든 일에 똑같은 정성을 붓는 습관도 조절해야 한다. 동아리 예산에 시뮬레이션을 3만 번 돌리고, 취미 3D 프린팅에 0.1밀리미터 오차를 맞추는 건 재미있지만, 모든 일에 99.9% 기준을 들이대고 끝난 프로젝트마저 제때 마무리 짓지 못하면 결국 제일 중요한 연구와 공부 시간이 샌다. 연구와 기초 공부는 끝까지 파고들되, 취미는 80%쯤에서 멈추고 즐길 줄 알아야 한다.
+모든 일에 똑같은 정성을 붓는 습관도 조절해야 한다. 동아리 예산에 시뮬레이션을 3만 번 돌리는 건 재미있지만, 모든 일에 99.9% 기준을 들이대고 끝난 프로젝트마저 제때 마무리 짓지 못하면 결국 제일 중요한 연구와 공부에 쓸 시간이 줄어든다. 연구와 기초 공부는 끝까지 파고들되, 취미는 80%쯤에서 멈추고 즐길 줄 알아야 한다.
 
 돌아보면 올해는 많이 깨지면서 내가 뭘 좋아하고 뭘 잘 못 견디는지 꽤 또렷해진 해였다. 내년에는 올해 붙잡은 질문들을 놓지 않고, 백지 앞에서 손으로 푸는 시간부터 늘려 보려고 한다.
