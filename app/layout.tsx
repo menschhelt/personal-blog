@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ThemeToggle } from "@/components/ThemeToggle";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -9,14 +10,25 @@ export const metadata: Metadata = {
     template: "%s — Sihoon Kim",
   },
   description:
-    "이해, 시장, 그리고 사람을 움직이는 것에 대한 노트. Notes on understanding, markets, and what moves people.",
+    "시스템, 모델의 원리, 그리고 우리가 무엇에 속고 있는지에 대한 기록.",
   openGraph: {
     title: "Sihoon Kim",
     description:
-      "이해, 시장, 그리고 사람을 움직이는 것에 대한 노트.",
+      "시스템, 모델의 원리, 그리고 우리가 무엇에 속고 있는지에 대한 기록.",
     type: "website",
   },
 };
+
+const themeInitScript = `
+(function() {
+  try {
+    var t = localStorage.getItem('theme');
+    if (t === 'dark' || t === 'light') {
+      document.documentElement.setAttribute('data-theme', t);
+    }
+  } catch (e) {}
+})();
+`;
 
 export default function RootLayout({
   children,
@@ -24,8 +36,19 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="ko">
+    <html lang="ko" suppressHydrationWarning>
       <head>
+        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap"
+        />
         <link
           rel="stylesheet"
           as="style"
@@ -37,22 +60,36 @@ export default function RootLayout({
         <div className="frame">
           <header className="site-header">
             <Link href="/" className="wordmark">
-              SIHOON&nbsp;KIM
+              Sihoon Kim
             </Link>
-            <nav className="site-nav">
-              <Link href="/">Index</Link>
-              <span className="dot" aria-hidden>
-                ·
-              </span>
-              <span className="loc">Seoul</span>
+            <nav className="site-nav" aria-label="주 메뉴">
+              <Link href="/">Writing</Link>
+              <Link href="/about">About</Link>
+              <a
+                href="https://github.com/menschhelt"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+              </a>
+              <ThemeToggle />
             </nav>
           </header>
 
           <main>{children}</main>
 
           <footer className="site-footer">
-            <span>© {new Date().getFullYear()}</span>
-            <span className="footer-note">Built in the open.</span>
+            <span>© {new Date().getFullYear()} Sihoon Kim</span>
+            <div className="footer-links">
+              <a
+                href="https://github.com/menschhelt"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+              </a>
+              <a href="mailto:menschhelt329@gmail.com">Email</a>
+            </div>
           </footer>
         </div>
       </body>
