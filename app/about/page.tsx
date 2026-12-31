@@ -107,27 +107,34 @@ const education = [
 export default function AboutPage() {
   return (
     <section className="about-shell">
-      <h1 className="about-title">김시훈 · Sihoon Kim</h1>
-      <p className="about-lead">
-        서울대학교 전기·정보공학부 학부생입니다(2027년 8월 졸업 예정). 2년 가까이
-        서울과 뉴욕에서 퀀트 트레이딩 엔진과 서비스를 만들었고, 샌프란시스코에서
-        공동창업해 제품을 출시했습니다. 모델 위에서 시스템을 만드는 일을 해
-        왔고, 지금은 모델이 왜 작동하는지 궁금해 서울대학교 MILAB에서 LLM
-        사후학습을 연구하고 있습니다.
-      </p>
+      <div className="about-header">
+        <div>
+          <h1 className="about-title">김시훈 · Sihoon Kim</h1>
+          <p className="about-lead">
+            서울대학교 전기·정보공학부 학부생입니다(2027년 8월 졸업 예정). 2년 가까이
+            서울과 뉴욕에서 퀀트 트레이딩 엔진과 서비스를 만들었고, 샌프란시스코에서
+            공동창업해 제품을 출시했습니다. 모델 위에서 시스템을 만드는 일을 해
+            왔고, 지금은 모델이 왜 작동하는지 궁금해 서울대학교 MILAB에서 LLM
+            사후학습을 연구하고 있습니다.
+          </p>
 
-      <div className="about-contact">
-        <span>Seoul, KR</span>
-        <span>·</span>
-        <a href="mailto:menschhelt329@gmail.com">menschhelt329@gmail.com</a>
-        <span>·</span>
-        <a
-          href="https://github.com/menschhelt"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          github.com/menschhelt
-        </a>
+          <div className="about-contact">
+            <span>Seoul, KR</span>
+            <span>·</span>
+            <a href="mailto:menschhelt329@gmail.com">menschhelt329@gmail.com</a>
+            <span>·</span>
+            <a
+              href="https://github.com/menschhelt"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              github.com/menschhelt
+            </a>
+          </div>
+        </div>
+        <figure className="about-portrait">
+          <img src="/images/profile.jpg" alt="김시훈" />
+        </figure>
       </div>
 
       <div className="cv-section">

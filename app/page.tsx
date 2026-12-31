@@ -18,13 +18,18 @@ export default function Home() {
             공부하고 있습니다. 일하고 공부하며 정리한 메모와 회고를 올립니다.
           </p>
         </div>
-        <div className="intro-meta">
-          <span className="status-line">
-            <span className="status-dot" aria-hidden="true" />
-            Seoul
-          </span>
-          <span>SNU ECE · MILAB</span>
-          <span>LLM Post-Training</span>
+        <div className="intro-aside">
+          <div className="intro-meta">
+            <span className="status-line">
+              <span className="status-dot" aria-hidden="true" />
+              Seoul
+            </span>
+            <span>SNU ECE · MILAB</span>
+            <span>LLM Post-Training</span>
+          </div>
+          <Link href="/about" className="intro-portrait" aria-label="About Sihoon Kim">
+            <img src="/images/profile.jpg" alt="김시훈" />
+          </Link>
         </div>
       </section>
 
