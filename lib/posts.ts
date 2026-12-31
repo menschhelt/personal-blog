@@ -35,8 +35,8 @@ export const posts: PostMeta[] = [
     file: "2026-retrospective.md",
     breaks: false,
     featured: true,
-    cover: "/images/2026/seoul-gwanak.jpg",
-    coverCaption: "Seoul, Gwanak Campus — 2026.10.03",
+    cover: "/images/2026/nyc-skyline.jpg",
+    coverCaption: "East River, New York — 2026.01.11",
   },
   {
     slug: "what-moves-people",
