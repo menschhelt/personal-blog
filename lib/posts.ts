@@ -27,16 +27,16 @@ export const posts: PostMeta[] = [
   {
     slug: "2026-retrospective",
     title: "2026년 회고",
-    subtitle: "뉴욕, 샌프란시스코, 그리고 서울로 돌아와 연구실에 들어가기까지.",
+    subtitle: "뉴욕과 샌프란시스코, 서울을 거치며 부서진 가설과 남은 결론들.",
     excerpt:
-      "1월을 뉴욕에서 시작해 샌프란시스코와 도쿄를 거쳐 서울로 돌아왔다. 퀀트 엔진을 만들다 퇴사했고, 창업해 제품을 내보았고, 가을부터는 연구실에 들어갔다. 올해 겪은 변화와 아직 풀리지 않은 고민을 정리했다.",
+      "퀀트 엔진과 AI 트레이딩, 스타트업 창업, 시스템 검증, 그리고 LLM 후학습 연구까지. 올해 직접 부딪히며 틀렸다고 확인한 전제들과 끝까지 살아남은 판단 기준을 정리했다.",
     date: "2026.12.31",
     category: "Note",
     file: "2026-retrospective.md",
     breaks: false,
     featured: true,
-    cover: "/images/2026/nyc-eastriver.jpg",
-    coverCaption: "New York, East River — 2026.05.17 03:09",
+    cover: "/images/2026/seoul-gwanak.jpg",
+    coverCaption: "Seoul, Gwanak Campus — 2026.10.03",
   },
   {
     slug: "what-moves-people",
