@@ -26,17 +26,6 @@ export type TocItem = {
 
 const allPosts: PostMeta[] = [
   {
-    slug: "timing",
-    title: "서툰 타이밍",
-    subtitle: "관념이 말이 되는 순간.",
-    excerpt:
-      "관념은 입 밖에 나와야 세상에 닿고, 나온 순간 듣는 사람이 의미를 정한다. 진리보다 타이밍이 말의 운명을 가르는 이유.",
-    date: "2027.01.02",
-    category: "Fragment",
-    file: "timing.md",
-    breaks: true,
-  },
-  {
     slug: "2026-retrospective",
     title: "2026년 회고",
     subtitle: "트레이딩, 창업, 그리고 연구실로 넘어오면서 바뀐 생각들.",
@@ -49,6 +38,17 @@ const allPosts: PostMeta[] = [
     featured: true,
     cover: "/images/2026/nyc-skyline.jpg",
     coverCaption: "East River, New York — 2026.01.11",
+  },
+  {
+    slug: "timing",
+    title: "서툰 타이밍",
+    subtitle: "관념이 말이 되는 순간.",
+    excerpt:
+      "관념은 입 밖에 나와야 세상에 닿고, 나온 순간 듣는 사람이 의미를 정한다. 진리보다 타이밍이 말의 운명을 가르는 이유.",
+    date: "2025.05.05",
+    category: "Fragment",
+    file: "timing.md",
+    breaks: true,
   },
   {
     slug: "what-moves-people",
