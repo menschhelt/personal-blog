@@ -252,33 +252,6 @@ main {
   display: block;
 }
 
-.intro-meta {
-  display: flex;
-  flex-direction: column;
-  gap: 0.45rem;
-  text-align: right;
-  font-family: var(--mono);
-  font-size: 0.74rem;
-  letter-spacing: 0.02em;
-  color: var(--muted);
-}
-
-.intro-meta .status-line {
-  display: inline-flex;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 0.45rem;
-  color: var(--ink);
-}
-
-.status-dot {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--signal);
-  display: inline-block;
-}
-
 @media (max-width: 760px) {
   .intro {
     grid-template-columns: 1fr;
@@ -291,12 +264,6 @@ main {
   }
   .intro-portrait {
     width: 64px;
-  }
-  .intro-meta {
-    text-align: left;
-  }
-  .intro-meta .status-line {
-    justify-content: flex-start;
   }
 }
 

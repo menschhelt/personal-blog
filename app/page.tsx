@@ -19,14 +19,6 @@ export default function Home() {
           </p>
         </div>
         <div className="intro-aside">
-          <div className="intro-meta">
-            <span className="status-line">
-              <span className="status-dot" aria-hidden="true" />
-              Seoul
-            </span>
-            <span>SNU ECE · MILAB</span>
-            <span>LLM Post-Training</span>
-          </div>
           <Link href="/about" className="intro-portrait" aria-label="About Sihoon Kim">
             <img src="/images/profile.jpg" alt="김시훈" />
           </Link>
