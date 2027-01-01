@@ -16,6 +16,7 @@ export type PostMeta = {
   featured?: boolean;
   cover?: string;
   coverCaption?: string;
+  hidden?: boolean;
 };
 
 export type TocItem = {
@@ -23,7 +24,18 @@ export type TocItem = {
   text: string;
 };
 
-export const posts: PostMeta[] = [
+const allPosts: PostMeta[] = [
+  {
+    slug: "timing",
+    title: "서툰 타이밍",
+    subtitle: "관념이 말이 되는 순간.",
+    excerpt:
+      "관념은 입 밖에 나와야 세상에 닿고, 나온 순간 듣는 사람이 의미를 정한다. 진리보다 타이밍이 말의 운명을 가르는 이유.",
+    date: "2027.01.02",
+    category: "Fragment",
+    file: "timing.md",
+    breaks: true,
+  },
   {
     slug: "2026-retrospective",
     title: "2026년 회고",
@@ -48,6 +60,7 @@ export const posts: PostMeta[] = [
     category: "Essay",
     file: "what-moves-people.md",
     breaks: true,
+    hidden: true,
   },
   {
     slug: "understanding",
@@ -60,8 +73,11 @@ export const posts: PostMeta[] = [
     category: "Essay",
     file: "understanding.md",
     breaks: true,
+    hidden: true,
   },
 ];
+
+export const posts: PostMeta[] = allPosts.filter((p) => !p.hidden);
 
 const CONTENT_DIR = path.join(process.cwd(), "content");
 
@@ -106,7 +122,7 @@ export function getReadingTime(slug: string): number {
 }
 
 export function getPostMeta(slug: string): PostMeta | undefined {
-  return posts.find((p) => p.slug === slug);
+  return allPosts.find((p) => p.slug === slug);
 }
 
 export function getPostContent(slug: string): {
