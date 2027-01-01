@@ -73,6 +73,17 @@ const allPosts: PostMeta[] = [
     breaks: true,
   },
   {
+    slug: "self-defense",
+    title: "부끄러움을 이기는 자기변호",
+    subtitle: "앞은 안개고 뒤만 선명하다.",
+    excerpt:
+      "누구나 뒤돌아보며 남을 논할 자격 아닌 자격을 얻는다. 그 말이 완전히 정당할 수 없다는 걸 알면서도 끝까지 자기변호를 해내야 하는 이유. 예비군 훈련 중에 쓴 글.",
+    date: "2024.04.21",
+    category: "Essay",
+    file: "self-defense.md",
+    breaks: true,
+  },
+  {
     slug: "what-moves-people",
     title: "사람은 무엇에 움직이는가",
     subtitle: "그리고 그 움직임은 지금 어떤 형식으로 담기고 있는가.",
