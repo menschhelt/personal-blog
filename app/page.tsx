@@ -6,20 +6,6 @@ export default function Home() {
 
   return (
     <>
-      <section className="intro">
-        <div>
-          <h1 className="intro-title">김시훈</h1>
-          <p className="intro-sub">
-            서울대 전기정보공학부 학부생. MILAB에서 LLM post-training 연구 인턴.
-          </p>
-        </div>
-        <div className="intro-aside">
-          <Link href="/about" className="intro-portrait" aria-label="About Sihoon Kim">
-            <img src="/images/profile.jpg" alt="김시훈" />
-          </Link>
-        </div>
-      </section>
-
       {featured && (
         <section className="featured" aria-label="최신 글">
           <div className="section-label">
