@@ -48,7 +48,7 @@ const labels: Record<
 export function CvView() {
   const searchParams = useSearchParams();
   const router = useRouter();
-  const initialLang: Lang = searchParams.get("lang") === "en" ? "en" : "ko";
+  const initialLang: Lang = searchParams.get("lang") === "ko" ? "ko" : "en";
   const [lang, setLang] = useState<Lang>(initialLang);
 
   useEffect(() => {
@@ -61,10 +61,10 @@ export function CvView() {
   const switchLang = (next: Lang) => {
     setLang(next);
     const params = new URLSearchParams(searchParams.toString());
-    if (next === "ko") {
+    if (next === "en") {
       params.delete("lang");
     } else {
-      params.set("lang", "en");
+      params.set("lang", "ko");
     }
     const qs = params.toString();
     router.replace(qs ? `/cv?${qs}` : "/cv", { scroll: false });
