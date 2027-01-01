@@ -65,6 +65,7 @@ export default function RootLayout({
             <nav className="site-nav" aria-label="주 메뉴">
               <Link href="/">Writing</Link>
               <Link href="/about">About</Link>
+              <Link href="/cv">CV</Link>
               <a
                 href="https://github.com/menschhelt"
                 target="_blank"
@@ -81,6 +82,7 @@ export default function RootLayout({
           <footer className="site-footer">
             <span>© {new Date().getFullYear()} Sihoon Kim</span>
             <div className="footer-links">
+              <Link href="/cv">CV</Link>
               <a
                 href="https://github.com/menschhelt"
                 target="_blank"

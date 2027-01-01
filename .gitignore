@@ -10,3 +10,6 @@ next-env.d.ts
 
 # OMC state
 .omc/
+
+# Private CV PDFs with personal phone/address
+public/cv/*_private.pdf

@@ -37,3 +37,10 @@ npx vercel --prod   # 프로덕션 배포
 1. `content/<slug>.md` 에 마크다운 추가
 2. `lib/posts.ts` 의 `posts` 배열에 메타 한 줄 추가
 끝. (본문 첫 줄이 `# 제목` 이면 페이지 헤더와 중복되므로 표시 단계에서 자동 제거된다.)
+
+## CV 마스터 관리 (웹 `/cv` · `/about` · KO/EN PDF 단일 동기화)
+
+1. `data/cv.json` (단일 마스터 소스, KO/EN) 수정
+2. `npm run cv:pdf` 실행 → `public/cv/SihoonKim_CV_KO.pdf` · `SihoonKim_CV_EN.pdf` 자동 갱신
+3. 커밋 & 푸시 (`/cv` 웹 열람, `/about`, 다운로드 PDF가 전부 자동 동기화되고 Git 히스토리로 트래킹됨)
+   *(개인정보 포함 제출용 PDF가 필요할 때는 로컬 JSON으로 `node scripts/build-cv-pdf.mjs --private /path/to/private.json` 실행 — `*_private.pdf`는 gitignore 처리됨)*

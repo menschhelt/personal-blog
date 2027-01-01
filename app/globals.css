@@ -1116,6 +1116,158 @@ main {
   }
 }
 
+/* ---------- CV Page Controls & Extensions ---------- */
+
+.cv-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.9rem 1.25rem;
+  padding-bottom: 1.5rem;
+  margin-bottom: 2.2rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.cv-toolbar-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.lang-switch {
+  display: inline-flex;
+  border: 1px solid var(--rule-strong);
+  border-radius: 999px;
+  padding: 2px;
+  background: var(--surface);
+}
+
+.lang-switch button {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  padding: 0.28rem 0.72rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background-color 0.2s var(--ease), color 0.2s var(--ease);
+}
+
+.lang-switch button:hover {
+  color: var(--ink);
+}
+
+.lang-switch button.active {
+  background: var(--ink);
+  color: var(--bg);
+}
+
+.cv-updated {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  color: var(--faint);
+}
+
+.cv-downloads,
+.about-cv-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.about-cv-bar {
+  margin-top: 1.15rem;
+}
+
+.cv-download-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.36rem 0.78rem;
+  border: 1px solid var(--rule-strong);
+  border-radius: 999px;
+  font-family: var(--mono);
+  font-size: 0.73rem;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+  background: transparent;
+  transition: background-color 0.2s var(--ease), color 0.2s var(--ease),
+    border-color 0.2s var(--ease);
+}
+
+.cv-download-link:hover {
+  background: var(--ink);
+  color: var(--bg);
+  border-color: var(--ink);
+}
+
+.contact-pair {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.contact-sep {
+  color: var(--faint);
+}
+
+.cv-interest-list {
+  list-style: none;
+  margin: 0;
+  padding: 1.1rem 0;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  font-size: 0.9rem;
+  line-height: 1.68;
+  color: var(--ink-2);
+  word-break: keep-all;
+}
+
+.cv-interest-list strong {
+  color: var(--ink);
+  font-weight: 560;
+}
+
+.timeline-ext {
+  margin-left: 0.55rem;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  font-weight: 400;
+  color: var(--muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--rule-strong);
+  transition: color 0.2s var(--ease);
+}
+
+.timeline-ext:hover {
+  color: var(--signal);
+}
+
+.timeline-note {
+  margin-top: 0.2rem;
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  color: var(--faint);
+}
+
+.timeline-row.compact-row {
+  padding: 0.85rem 0;
+}
+
+.skills-row-contents {
+  display: contents;
+}
+
 /* ---------- Not Found ---------- */
 
 .notfound {

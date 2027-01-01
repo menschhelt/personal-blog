@@ -1,0 +1,421 @@
+{
+  "updated": "2027.01",
+  "profile": {
+    "nameKo": "김시훈",
+    "nameEn": "Sihoon Kim",
+    "location": {
+      "ko": "서울",
+      "en": "Seoul, South Korea"
+    },
+    "emails": [
+      "menschhelt329@gmail.com",
+      "bb9876543@snu.ac.kr"
+    ],
+    "github": {
+      "label": "github.com/menschhelt",
+      "url": "https://github.com/menschhelt"
+    },
+    "website": {
+      "label": "sihoonkim.vercel.app",
+      "url": "https://sihoonkim.vercel.app"
+    }
+  },
+  "summary": {
+    "ko": "서울대학교 전기·정보공학부 학부생입니다(2027년 8월 졸업 예정). 2년 가까이 서울과 뉴욕에서 퀀트 트레이딩 엔진과 서비스를 만들었고, 샌프란시스코에서 공동창업해 제품을 출시했습니다. 그동안 모델을 활용해 시스템을 만드는 일을 해 왔고, 지금은 모델 자체가 왜 작동하는지 궁금해 서울대학교 MILAB에서 LLM 사후학습을 연구하고 있습니다.",
+    "en": "Undergraduate in Electrical and Computer Engineering at Seoul National University (expected Aug 2027). I spent nearly two years in Seoul and New York building quantitative trading engines and production services, then co-founded a startup in San Francisco and shipped a live product. Having built systems on top of models, I am now an undergraduate research intern at SNU MILAB studying why models work and how LLM post-training shapes their behavior."
+  },
+  "researchInterests": {
+    "ko": [
+      {
+        "title": "Forward / Reverse KL의 통합적 관점과 Post-Training 원리",
+        "detail": "사전학습(SSL) → SFT(Forward KL) → RL(Reverse KL) 순서가 잘 작동할 수밖에 없는 분포·최적화 관점의 구조적 이해"
+      },
+      {
+        "title": "SFT와 RL의 경계를 넘는 학습 방법",
+        "detail": "KL/f-divergence 기하학, RLVR 및 온-폴리시 증류(OPD)에서의 엔트로피·추론 다양성(Pass@k)과 일반화"
+      }
+    ],
+    "en": [
+      {
+        "title": "Unified View of Forward & Reverse KL in Post-Training",
+        "detail": "Distributional and optimization principles explaining why the staged SSL → SFT (Forward KL) → RL (Reverse KL) pipeline works so consistently"
+      },
+      {
+        "title": "Beyond the SFT–RL Boundary",
+        "detail": "KL/f-divergence geometry, entropy and reasoning diversity (Pass@k) under RLVR and on-policy distillation (OPD), and OOD generalization"
+      }
+    ]
+  },
+  "research": [
+    {
+      "period": {
+        "ko": "2026.10 — 현재",
+        "en": "Oct 2026 — Present"
+      },
+      "org": {
+        "ko": "서울대학교 MILAB (Machine Intelligence Lab)",
+        "en": "MILAB (Machine Intelligence Lab), Seoul National University"
+      },
+      "role": {
+        "ko": "학부 연구 인턴 · 지도교수 정교민 · 서울",
+        "en": "Undergraduate Research Intern · Advisor: Prof. Kyomin Jung · Seoul"
+      },
+      "items": {
+        "ko": [
+          "Forward/Reverse KL 기하학, SFT·RL 분포 동역학, RLVR 및 온-폴리시 증류(OPD)에서의 엔트로피와 추론 다양성(Pass@k) 문헌 정리 및 랩 세미나 발표",
+          "verl(Slurm·Ray·FSDP·vLLM) 분산 학습 환경에서 PPO·GRPO 파이프라인 구동 및 미니배치·정책 변화 동역학 분석"
+        ],
+        "en": [
+          "Literature synthesis and lab seminar presentations on Forward/Reverse KL geometry, SFT–RL distributional dynamics, and entropy/diversity (Pass@k) in RLVR and on-policy distillation (OPD)",
+          "Hands-on distributed LLM RL training (PPO, GRPO) on Slurm/Ray/FSDP/vLLM with verl, analyzing mini-batch and policy-shift dynamics"
+        ]
+      }
+    }
+  ],
+  "experience": [
+    {
+      "period": {
+        "ko": "2026.06 — 2026.08",
+        "en": "Jun — Aug 2026"
+      },
+      "org": {
+        "ko": "Linchpin Labs",
+        "en": "Linchpin Labs"
+      },
+      "role": {
+        "ko": "공동창업자 · 샌프란시스코 / 서울",
+        "en": "Co-founder · San Francisco / Seoul"
+      },
+      "link": {
+        "label": "pingnowgolf.com",
+        "url": "https://pingnowgolf.com"
+      },
+      "items": {
+        "ko": [
+          "석 달 동안 고전소설 기반 AI 단편영화 파이프라인, 미국 의료 사전승인(P2P) 심사, 골프 티타임 알림 서비스 PingNow 등 세 가지 가설을 고속 검증·피벗",
+          "PingNow(pingnowgolf.com)의 FastAPI·PostgreSQL 백엔드, 다중 예약 사이트 크롤러, 알림 파이프라인, Next.js 프론트엔드를 구축해 AWS EC2·Docker로 출시"
+        ],
+        "en": [
+          "Rapidly tested three product hypotheses in three months: a prose-to-film AI pipeline from public-domain novels, U.S. medical prior-authorization review, and PingNow",
+          "Built and launched PingNow (pingnowgolf.com) end-to-end: FastAPI/PostgreSQL backend, multi-site booking crawler, SMS alert pipeline, and Next.js frontend deployed on AWS EC2 with Docker"
+        ]
+      }
+    },
+    {
+      "period": {
+        "ko": "2025.10 — 2026.06",
+        "en": "Oct 2025 — Jun 2026"
+      },
+      "org": {
+        "ko": "Clypt AI Corp.",
+        "en": "Clypt AI Corp."
+      },
+      "role": {
+        "ko": "Founding Engineer, Quantitative Engineer · 뉴욕 / 서울",
+        "en": "Founding Engineer, Quantitative Engineer · New York / Seoul"
+      },
+      "link": {
+        "label": "clypt.ai",
+        "url": "https://clypt.ai"
+      },
+      "note": {
+        "ko": "뉴욕 대면 근무 (2026.01–02, 2026.04–05) · 비창업자 임직원 중 최대 스톡옵션 수여",
+        "en": "On-site in New York (Jan–Feb & Apr–May 2026) · Largest equity grant among non-founding employees"
+      },
+      "items": {
+        "ko": [
+          "단일 전략 API가 백테스팅·모의거래·실거래에서 그대로 돌아가고, 연산자 그래프를 틱 단위로 평가해 룩어헤드 편향과 시점별 변동 유니버스로 생존 편향을 구조적으로 막는 퀀트 엔진 단독 주도",
+          "Colab형 멀티유저 리서치 환경(유저별 컴퓨팅 격리, AWS EC2 오토스케일링) 설계 및 Hyperliquid 기반 멀티 LLM 에이전트 트레이딩 플랫폼 베타(v3) 출시"
+        ],
+        "en": [
+          "Independently led the core tick-by-tick quant engine for a decentralized hedge-fund platform: one strategy API runs identically in backtesting, paper, and live trading, structurally ruling out look-ahead bias (computation-graph evaluation) and survivorship bias (time-varying asset universes)",
+          "Designed a multi-user Colab-like research environment (per-user compute isolation, AWS EC2 autoscaling) and shipped beta v3 of a multi-LLM-agent trading platform on Hyperliquid"
+        ]
+      }
+    },
+    {
+      "period": {
+        "ko": "2024.11 — 2025.08",
+        "en": "Nov 2024 — Aug 2025"
+      },
+      "org": {
+        "ko": "5010 Technologies (Machine Lab Pro)",
+        "en": "5010 Technologies (Machine Lab Pro)"
+      },
+      "role": {
+        "ko": "Quantitative Engineer · 서울",
+        "en": "Quantitative Engineer · Seoul"
+      },
+      "items": {
+        "ko": [
+          "백테스팅 프레임워크와 거래소 API 기반 사내 시장 데이터베이스 수집기 구축",
+          "거래소 간 차익거래 전략(CEAT)을 C++로 개발하고 트레이딩 지표·시계열 예측 모델 설계 및 Docker 패키징 배포"
+        ],
+        "en": [
+          "Built an in-house backtesting framework and exchange-API market-data collectors",
+          "Implemented CEAT, a cross-exchange arbitrage strategy, in C++; designed trading indicators and time-series forecasting models deployed via Docker"
+        ]
+      }
+    },
+    {
+      "period": {
+        "ko": "등록",
+        "en": "Registered"
+      },
+      "org": {
+        "ko": "WorldQuant BRAIN",
+        "en": "WorldQuant BRAIN"
+      },
+      "role": {
+        "ko": "Research Consultant",
+        "en": "Research Consultant"
+      },
+      "items": {
+        "ko": [
+          "WorldQuant 정량 알파 리서치 플랫폼 BRAIN 공식 리서치 컨설턴트"
+        ],
+        "en": [
+          "Registered quantitative alpha research consultant on WorldQuant BRAIN"
+        ]
+      }
+    }
+  ],
+  "projects": [
+    {
+      "period": {
+        "ko": "2026",
+        "en": "2026"
+      },
+      "title": {
+        "ko": "2026 SNU RC Car Racing Challenge — 1위 (팀 Moonshot)",
+        "en": "2026 SNU RC Car Racing Challenge — 1st Place (Team Moonshot)"
+      },
+      "desc": {
+        "ko": "자율주행 RC카 랩타임 경주 1위.",
+        "en": "1st place in the autonomous RC car lap-time race."
+      },
+      "link": {
+        "label": "youtube.com/watch?v=_87Wke3mNjk",
+        "url": "https://www.youtube.com/watch?v=_87Wke3mNjk"
+      }
+    },
+    {
+      "period": {
+        "ko": "2026.04",
+        "en": "Apr 2026"
+      },
+      "title": {
+        "ko": "Unloop",
+        "en": "Unloop"
+      },
+      "desc": {
+        "ko": "인지행동치료(CBT) 기법으로 사용자가 자신의 인지 왜곡을 돌아보도록 돕는 대화형 웰니스 앱(1개월 제작).",
+        "en": "One-month build of a CBT-informed conversational wellness app helping users recognize cognitive distortions."
+      },
+      "link": {
+        "label": "instagram.com/unloop_i",
+        "url": "https://www.instagram.com/unloop_i/"
+      }
+    },
+    {
+      "period": {
+        "ko": "2025.01 — 2025.05",
+        "en": "Jan — May 2025"
+      },
+      "title": {
+        "ko": "Bodhis",
+        "en": "Bodhis"
+      },
+      "desc": {
+        "ko": "웹 크롤링 기반 사찰·템플스테이 검색과 '부처 AI' 대화형 어시스턴트 베타. 백엔드·기획·현장 인터뷰·IR 담당.",
+        "en": "Beta platform for web-crawled temple/templestay search and a conversational AI assistant; contributed backend development and led planning, field interviews, and IR."
+      }
+    },
+    {
+      "period": {
+        "ko": "2024.09 — 2024.10",
+        "en": "Sep — Oct 2024"
+      },
+      "title": {
+        "ko": "2024 SNU BH Datathon — 본선 진출",
+        "en": "2024 SNU BH Datathon — Finalist"
+      },
+      "desc": {
+        "ko": "원천 임상 데이터 기반 급성 신손상(AKI) 전처리 및 분류 모델 개발.",
+        "en": "Acute kidney injury (AKI) prediction from raw clinical records; preprocessing and classification modeling."
+      }
+    },
+    {
+      "period": {
+        "ko": "2024.08",
+        "en": "Aug 2024"
+      },
+      "title": {
+        "ko": "2024 KOPIS 데이터 분석 공모전 — 장려상 (3위)",
+        "en": "2024 KOPIS Data Analysis Competition — Encouragement Award (3rd Place)"
+      },
+      "desc": {
+        "ko": "공연 예매 데이터 수요 예측(Prophet)과 PPO 강화학습 스케줄러를 결합한 공연 일정 최적화. 기획·전처리·예측 모델 담당.",
+        "en": "Combined Prophet ticket-demand forecasting with a PPO reinforcement-learning scheduler to optimize performance schedules; led planning, preprocessing, and forecasting."
+      }
+    },
+    {
+      "period": {
+        "ko": "2024.08",
+        "en": "Aug 2024"
+      },
+      "title": {
+        "ko": "2024 스마트농업 AI 경진대회 — 예선 통과 · 1차 해커톤 진출",
+        "en": "2024 Smart Agriculture AI Competition — Advanced to Hackathon Round"
+      },
+      "desc": {
+        "ko": "농가 환경 센서와 생육 기록으로 딸기 생육을 예측하는 다중 시계열 모델 통합 튜닝 파이프라인 구축.",
+        "en": "Built a unified pipeline swapping and tuning multiple time-series models to forecast strawberry growth from farm sensors."
+      }
+    },
+    {
+      "period": {
+        "ko": "2024.07 — 2024.08",
+        "en": "Jul — Aug 2024"
+      },
+      "title": {
+        "ko": "2024 SNU FastMRI Challenge — 144팀 중 15위 (Public Leaderboard)",
+        "en": "2024 SNU FastMRI Challenge — 15th of 144 Teams (Public Leaderboard)"
+      },
+      "desc": {
+        "ko": "미학습 가속 배수에서의 MRI 복원 견고성을 위해 End-to-End VarNet에 무작위 가속 마스크 정규화 적용 및 실험·모니터링 담당.",
+        "en": "Applied randomized acceleration masks to End-to-End VarNet to curb mask overfitting and improve OOD acceleration-factor robustness in aliased MRI reconstruction."
+      }
+    },
+    {
+      "period": {
+        "ko": "2023.06",
+        "en": "Jun 2023"
+      },
+      "title": {
+        "ko": "제1회 해군·해병대 AI 경진대회 — 본선 진출",
+        "en": "1st Navy / Marine Corps AI Competition — Finalist"
+      },
+      "desc": {
+        "ko": "현역 복무 중 드론 영상 UAV 탐지(Faster R-CNN·RetinaNet·YOLO) 데이터·학습 파이프라인 단독 구축.",
+        "en": "Built an end-to-end UAV detection pipeline (Faster R-CNN, RetinaNet, YOLO) from ground-level drone footage while on active military duty."
+      }
+    }
+  ],
+  "education": [
+    {
+      "period": {
+        "ko": "2021.03 — 2027.08",
+        "en": "Mar 2021 — Expected Aug 2027"
+      },
+      "school": {
+        "ko": "서울대학교",
+        "en": "Seoul National University"
+      },
+      "degree": {
+        "ko": "전기·정보공학부 학사 (졸업 예정)",
+        "en": "B.S. in Electrical and Computer Engineering (Expected)"
+      },
+      "detail": {
+        "ko": "전공 평점 3.69 / 4.3, 전체 평점 3.54 / 4.3 · 병역 휴학 (2022.06–2023.12)",
+        "en": "GPA 3.69 / 4.3 (major), 3.54 / 4.3 (overall) · Military service leave (Jun 2022–Dec 2023)"
+      },
+      "coursework": {
+        "ko": "주요 이수: 선형대수학(A+), 심층신경망의 수학적 기초(A0), 지능시스템개론(A0), 프로그래밍 방법론(A0), 스토캐스틱 제어 및 강화학습(대학원), 딥러닝의 기초, 자료구조(2026-2)",
+        "en": "Coursework: Linear Algebra (A+), Mathematical Foundations of Deep Neural Networks (A0), Intro to Intelligent Systems (A0), Programming Methodology (A0), Stochastic Control & Reinforcement Learning (Graduate), Foundations of Deep Learning, Data Structures"
+      }
+    },
+    {
+      "period": {
+        "ko": "2019.03 — 2021.02",
+        "en": "Mar 2019 — Feb 2021"
+      },
+      "school": {
+        "ko": "창원과학고등학교",
+        "en": "Changwon Science High School"
+      },
+      "degree": {
+        "ko": "조기졸업 (82명 중 7등)",
+        "en": "Early Graduation (Ranked 7th of 82)"
+      },
+      "detail": {
+        "ko": "물리 학술동아리 회장",
+        "en": "President, Physics Academic Club"
+      }
+    }
+  ],
+  "honorsAndService": [
+    {
+      "period": {
+        "ko": "2020",
+        "en": "2020"
+      },
+      "title": {
+        "ko": "한성노벨영재장학재단 7기 장학생",
+        "en": "Han Sung Nobel Genius Scholarship Foundation, 7th Cohort"
+      }
+    },
+    {
+      "period": {
+        "ko": "2019, 2020",
+        "en": "2019, 2020"
+      },
+      "title": {
+        "ko": "백엽장학재단 장학생",
+        "en": "Baekyeop Scholarship Foundation Scholar"
+      }
+    },
+    {
+      "period": {
+        "ko": "2022.06 — 2023.12",
+        "en": "Jun 2022 — Dec 2023"
+      },
+      "title": {
+        "ko": "대한민국 해병대 — 병장 만기전역",
+        "en": "Republic of Korea Marine Corps — Sergeant, Honorable Discharge"
+      }
+    }
+  ],
+  "skills": [
+    {
+      "label": {
+        "ko": "ML / RL",
+        "en": "ML / RL"
+      },
+      "value": {
+        "ko": "PyTorch, verl, vLLM, PyTorch FSDP, Ray, W&B · LLM Post-Training (PPO, GRPO, OPD), 객체 탐지, MRI 복원, 시계열 예측",
+        "en": "PyTorch, verl, vLLM, PyTorch FSDP, Ray, W&B · LLM Post-Training (PPO, GRPO, OPD), Object Detection, MRI Reconstruction, Time-Series"
+      }
+    },
+    {
+      "label": {
+        "ko": "Languages",
+        "en": "Languages"
+      },
+      "value": {
+        "ko": "Python, C / C++, Rust, TypeScript, SQL, R, MATLAB, Verilog",
+        "en": "Python, C / C++, Rust, TypeScript, SQL, R, MATLAB, Verilog"
+      }
+    },
+    {
+      "label": {
+        "ko": "Systems",
+        "en": "Systems"
+      },
+      "value": {
+        "ko": "Slurm GPU 클러스터, 틱 단위 백테스팅·실거래 엔진, FastAPI, PostgreSQL, Next.js / React, Docker, AWS EC2, Git",
+        "en": "Slurm GPU Clusters, Tick-by-Tick Trading Engines, FastAPI, PostgreSQL, Next.js / React, Docker, AWS EC2, Git"
+      }
+    },
+    {
+      "label": {
+        "ko": "Spoken",
+        "en": "Spoken"
+      },
+      "value": {
+        "ko": "한국어 (모국어) · 영어 (비즈니스 및 연구 소통 가능)",
+        "en": "Korean (Native) · English (Professional working proficiency)"
+      }
+    }
+  ]
+}
