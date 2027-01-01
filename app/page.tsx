@@ -8,14 +8,11 @@ export default function Home() {
     <>
       <section className="intro">
         <div>
-          <h1 className="intro-title">
-            AI로 시스템을 만들다가,
-            <br />
-            요즘은 모델이 왜 작동하는지 연구합니다.
-          </h1>
+          <h1 className="intro-title">김시훈</h1>
           <p className="intro-sub">
-            서울대학교 전기·정보공학부 학부생이며, MILAB에서 LLM 사후학습을
-            공부하고 있습니다. 일하고 공부하며 정리한 메모와 회고를 올립니다.
+            서울대 전기정보공학부 학부생이고 MILAB에서 LLM post-training 연구
+            인턴을 하고 있다. 그 전에는 퀀트 트레이딩 스타트업에서 일했고
+            창업을 해 봤다가 접었다. 하면서 생각이 바뀐 것들을 적어 둔다.
           </p>
         </div>
         <div className="intro-aside">
