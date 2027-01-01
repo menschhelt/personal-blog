@@ -10,9 +10,7 @@ export default function Home() {
         <div>
           <h1 className="intro-title">김시훈</h1>
           <p className="intro-sub">
-            서울대 전기정보공학부 학부생이고 MILAB에서 LLM post-training 연구
-            인턴을 하고 있다. 그 전에는 퀀트 트레이딩 스타트업에서 일했고
-            창업을 해 봤다가 접었다. 하면서 생각이 바뀐 것들을 적어 둔다.
+            서울대 전기정보공학부 학부생. MILAB에서 LLM post-training 연구 인턴.
           </p>
         </div>
         <div className="intro-aside">
