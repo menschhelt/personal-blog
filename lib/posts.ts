@@ -51,6 +51,28 @@ const allPosts: PostMeta[] = [
     breaks: true,
   },
   {
+    slug: "blue",
+    title: "나는 단지 푸름을 원했나",
+    subtitle: "쉽게 좋아하지도 미워하지도 못하는 사람의 숙제.",
+    excerpt:
+      "호불호와 현명함이 겹치는 자리를 넓히고 싶어서, 내가 원하는 삶의 모양부터 하나씩 정해 보기로 한 봄의 기록.",
+    date: "2025.04.11",
+    category: "Essay",
+    file: "blue.md",
+    breaks: true,
+  },
+  {
+    slug: "loss-of-taste",
+    title: "미(美)각의 상실",
+    subtitle: "내가 아름답다 느끼는 것들에는 아픔이 있다.",
+    excerpt:
+      "아름답게 만드는 법을 알았고 그래서 아름다움이 나만의 마약이 됐다. 그 눈을 잃고 나서 쓴 산문시.",
+    date: "2024.10.27",
+    category: "Fragment",
+    file: "loss-of-taste.md",
+    breaks: true,
+  },
+  {
     slug: "what-moves-people",
     title: "사람은 무엇에 움직이는가",
     subtitle: "그리고 그 움직임은 지금 어떤 형식으로 담기고 있는가.",
