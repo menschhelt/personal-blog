@@ -119,8 +119,8 @@
         "url": "https://clypt.ai"
       },
       "note": {
-        "ko": "뉴욕 대면 근무 (2026.01–02, 2026.04–05) · 비창업자 임직원 중 최대 스톡옵션 수여",
-        "en": "On-site in New York (Jan–Feb & Apr–May 2026) · Largest equity grant among non-founding employees"
+        "ko": "뉴욕 대면 근무 (2026.01–02, 2026.04–05)",
+        "en": "On-site in New York (Jan–Feb & Apr–May 2026)"
       },
       "items": {
         "ko": [
@@ -317,8 +317,8 @@
         "en": "B.S. in Electrical and Computer Engineering (Expected)"
       },
       "detail": {
-        "ko": "전공 평점 3.69 / 4.3, 전체 평점 3.54 / 4.3 · 병역 휴학 (2022.06–2023.12)",
-        "en": "GPA 3.69 / 4.3 (major), 3.54 / 4.3 (overall) · Military service leave (Jun 2022–Dec 2023)"
+        "ko": "병역 휴학 (2022.06–2023.12)",
+        "en": "Military service leave (Jun 2022–Dec 2023)"
       },
       "coursework": {
         "ko": "주요 이수: 선형대수학(A+), 심층신경망의 수학적 기초(A0), 지능시스템개론(A0), 프로그래밍 방법론(A0), 스토캐스틱 제어 및 강화학습(대학원), 딥러닝의 기초, 자료구조(2026-2)",
