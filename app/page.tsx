@@ -1,66 +1,31 @@
 import Link from "next/link";
-import { posts, getReadingTime } from "@/lib/posts";
+import { posts } from "@/lib/posts";
 
 export default function Home() {
-  const featured = posts.find((p) => p.featured) ?? posts[0];
+  const years = Array.from(new Set(posts.map((p) => p.date.slice(0, 4))));
 
   return (
-    <>
-      {featured && (
-        <section className="featured" aria-label="최신 글">
-          <div className="section-label">
-            <span>Latest</span>
-            <span>{featured.date}</span>
-          </div>
-          <Link href={`/posts/${featured.slug}`} className="featured-link">
-            {featured.cover && (
-              <div className="featured-media">
-                <img
-                  src={featured.cover}
-                  alt={featured.coverCaption ?? featured.title}
-                />
-              </div>
-            )}
-            <div className="featured-body">
-              <div className="featured-meta">
-                <span className="featured-year">2026</span>
-                <span>·</span>
-                <span>{featured.category}</span>
-                <span>·</span>
-                <span>{getReadingTime(featured.slug)} min</span>
-              </div>
-              <h2 className="featured-title">{featured.title}</h2>
-              <p className="featured-excerpt">{featured.excerpt}</p>
-              <span className="featured-cta">
-                읽기 <span className="arrow" aria-hidden="true">→</span>
-              </span>
-            </div>
-          </Link>
-        </section>
-      )}
-
-      <section className="index-section" aria-label="전체 글 목록">
-        <div className="section-label">
-          <span>Writing</span>
-          <span>{String(posts.length).padStart(2, "0")}</span>
+    <section className="writing" aria-label="글 목록">
+      {years.map((year) => (
+        <div className="year-group" key={year}>
+          <h2 className="year-label">{year}</h2>
+          <ul className="post-list">
+            {posts
+              .filter((p) => p.date.startsWith(year))
+              .map((p) => (
+                <li className="post-row" key={p.slug}>
+                  <Link className="post-link" href={`/posts/${p.slug}`}>
+                    <span className="post-date">{p.date.slice(5)}</span>
+                    <div className="post-main">
+                      <h3 className="post-title">{p.title}</h3>
+                      <p className="post-sub">{p.subtitle}</p>
+                    </div>
+                  </Link>
+                </li>
+              ))}
+          </ul>
         </div>
-        <ul className="post-list">
-          {posts.map((p) => (
-            <li className="post-row" key={p.slug}>
-              <Link className="post-link" href={`/posts/${p.slug}`}>
-                <span className="post-date">{p.date}</span>
-                <div className="post-main">
-                  <h3 className="post-title">{p.title}</h3>
-                  <p className="post-sub">{p.subtitle}</p>
-                </div>
-                <span className="post-tag">
-                  {getReadingTime(p.slug)} min
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </section>
-    </>
+      ))}
+    </section>
   );
 }
